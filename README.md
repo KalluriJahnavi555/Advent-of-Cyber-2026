@@ -8,11 +8,6 @@ Through TryHackMe's Advent of Cyber, I will be documenting my investigations, mi
 
 My goal is not just to solve challenges, but to understand the reasoning behind every solution.
 
-## Learning Journal
-
-| Challenge | Topics | Status |
-|---|---|---|
-| Warm-Up | Digital Forensics, Networking, Social Engineering, Incident Response | Containment completed |
 
 ## What I Aim to Develop
 
