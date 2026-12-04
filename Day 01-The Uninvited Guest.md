@@ -1,10 +1,10 @@
-# Advent of Cyber 2026 | Day 1 — The Uninvited Guest
+# Advent of Cyber 2026 | Day 1: The Uninvited Guest
 
-> A beginner's journey into cybersecurity, one investigation at a time.
+> Journey into cybersecurity, one investigation at a time.
 
 **Platform:** TryHackMe | **Environment:** ElfOS (simulated Windows workstation)  
 **Focus:** User accounts, privileges, security logs and incident investigation  
-**Status:** Investigation in progress
+
 
 
 ## What is the challenge?
@@ -32,7 +32,7 @@ Windows Event Viewer, meanwhile, allows us to examine recorded security events. 
 
 A successful logon does not necessarily mean the activity was authorized. This is something I wanted to keep in mind throughout the investigation.
 
-## My investigation — step by step
+## My investigation- step by step
 
 ### Step 1: Identify the existing local user accounts
 
