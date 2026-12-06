@@ -9,13 +9,7 @@
 
 ---
 
-## 1. Why I started Advent of Cyber
-
-After completing my CompTIA Security+ certification, I realised that knowing cybersecurity concepts and actually applying them are two different things. I wanted to move beyond theory, get comfortable with technical environments, and understand how security investigations work in practice.
-
-I started Advent of Cyber with the warm-up challenge, followed by operating system fundamentals, password security, and phishing. Each challenge is helping me connect something I learned in Security+ with something I can actually see, investigate, or try in a lab.
-
-I am still exploring different cybersecurity domains, including vulnerability management, GRC and technical security. I haven't decided whether red teaming is my long-term direction, and that is okay. For now, my goal is to build strong foundations and discover what genuinely interests me rather than force myself into a particular role.
+## 1. Just a thought!
 
 Day 4 reminded me that before investigating a suspicious system, I should probably know which system I am investigating. Sounds obvious. My first few Linux commands politely disagreed.
 
@@ -242,7 +236,7 @@ Security+ gave me the language to describe these concepts. This exercise helped 
 
 ## 8. Connecting this to my SAP BW experience
 
-In my current role as a Lead Business Intelligence Analyst working in SAP BW production support, I regularly investigate technical issues by gathering information before making changes. Although the systems and tools are different, the underlying investigative approach is familiar.
+In my current role on SAP BW, I regularly investigate technical issues by gathering information before making changes. Although the systems and tools are different, the underlying investigative approach is familiar.
 
 | My SAP BW production support experience | Equivalent mindset in cybersecurity |
 | --- | --- |
