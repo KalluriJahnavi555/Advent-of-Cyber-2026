@@ -92,15 +92,6 @@ The exercise gave immediate feedback after a verdict, which helped me understand
 
 *The table records the investigation verdicts and the evidence available in my notes. I did not capture the expanded sender addresses or link destinations for every message. The final flag and completion score are not included.*
 
-### The mistake that taught me the most
-
-I incorrectly classified the fourth email, which appeared to come from the TBFC Helpdesk, as legitimate.
-
-The lab feedback revealed that the verification link led to `tbfc-helpdesk-support[.]thm`, a domain unrelated to the expected organizational domain. The email also used a generic greeting and threatened account suspension.
-
-This was a useful reminder that I should not trust a message simply because it appears to come from IT support. As someone accustomed to responding to production issues, I can see how a familiar operational request might trigger a quick response.
-
-Interestingly, urgent account suspension can also happen during a genuine security incident. The decisive clue here was not urgency alone, but the unrelated destination and the surrounding context.
 
 ### The final email brought everything together
 
@@ -169,25 +160,45 @@ Instead of following the link, I would independently open the approved SAP envir
 
 My SAP BW experience does not automatically make me a security analyst, but it gives me a foundation in monitoring, evidence-based troubleshooting, escalation and understanding operational impact. These are skills I can build on while learning cybersecurity-specific tools and techniques.
 
+
 ## 8. How a Phishing Investigation Fits into the Bigger Picture
 
-```mermaid
-flowchart TD
-    A[Deceptive email arrives] --> B[Email security controls inspect message]
-    B -->|Not blocked| C[Recipient receives email]
-    C --> D[Inspect sender and destination]
-    D --> E[Verify request through a trusted channel]
-    E -->|Suspicious| F[Report to security team]
-    E -->|Independently verified| G[Proceed through approved channel]
-    F --> H[SOC investigates exposure and evidence]
-    H --> I[Contain threats and improve defenses]
+```text
+Deceptive email arrives
+          |
+          v
+Email security controls inspect the message
+          |
+          v
+Email reaches the recipient (if not blocked)
+          |
+          v
+Inspect sender address and link destination
+          |
+          v
+Verify the request through a trusted channel
+          |
+          +-- Suspicious or unverified
+          |       |
+          |       v
+          |   Report to the security team
+          |       |
+          |       v
+          |   SOC investigates evidence and exposure
+          |       |
+          |       v
+          |   Contain the threat and improve defenses
+          |
+          +-- Independently verified
+                  |
+                  v
+              Proceed through an approved channel
 ```
 
-This is a simplified real-world defensive workflow, not a description of tools implemented in the lab. In practice, a security analyst may also inspect email headers, safely analyze URLs and attachments, search for other recipients and determine whether anyone clicked or disclosed information.
 
 ## 9. My Key Takeaway
 
-Before this challenge, I understood phishing primarily as a deceptive email containing a malicious link. What I found more interesting this time was how much of the attack happens before a person ever clicks anything.
+What I found more interesting this time was how much of the attack happens before a person ever clicks anything.
 
 Some messages exploit excitement, some exploit fear, and others exploit the desire to do one's job responsibly. The technical details matter, but so does understanding why a person might trust the message in the first place.
 
