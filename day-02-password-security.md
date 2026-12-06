@@ -4,13 +4,9 @@
 
 **Platform:** TryHackMe — Advent of Cyber 2026  
 **Topic:** Password Security  
-**Mini-game:** PassSec — The Break-In  
-**Score:** 17/20 (85%)  
+**Mini-game:** PassSec — The Break-In   
 **Scope:** Partial Day 2 walkthrough
 
-## Why I Started Exploring the Red Team Side of Cybersecurity
-
-After completing my CompTIA Security+ certification, I wanted to move beyond theoretical knowledge and understand how cybersecurity concepts work in practice. I started exploring the Red Team side, not because I have already decided that offensive security is my career path, but because I am curious about how attackers think and how that understanding can help us defend systems better.
 
 I began Advent of Cyber with the warm-up challenge. Day 2 brought me to something most of us interact with every single day: passwords. What caught my attention was how closely password security is connected to human psychology. Our tendency to choose familiar things and take shortcuts can become a security weakness.
 
@@ -112,23 +108,51 @@ One thing I enjoyed was recognising concepts I had previously studied for Securi
 
 Monitoring, incident response and MFA are connected defensive concepts, not controls I configured or tested in this mini-game.
 
+
 ## Thinking Like an Attacker and a Defender
 
-From an attacker's perspective, the question is: *What makes this password predictable?* From a defender's perspective: *How can we make secure behaviour easier while reducing password-based attacks?*
+From an attacker's perspective, the question is: *What makes this password predictable?*
 
-```mermaid
-flowchart TD
-    A[Predictable or reused password] --> B[Password-based attack opportunity]
-    B --> C[Potential account compromise]
-    C --> D[Potential unauthorised access or changes]
-    E[Long, random, unique passwords] -.-> B
-    F[MFA and login protections] -.-> C
-    G[Least privilege and monitoring] -.-> D
-```
+From a defender's perspective, the question is: *How can we make secure behaviour easier while reducing password-based attacks?*
 
-The dotted lines represent defensive controls that reduce risk or impact. This is a simplified conceptual flow, not a reconstruction of the fictional attack.
+### Understanding the Attack Flow
 
-My SAP BW experience also helped me relate to the story. If someone gained access to an enterprise account, the impact would depend on the permissions assigned to it. Authentication protects the entry point, while authorisation limits what an authenticated user can do. Both matter.
+Human habits and predictable passwords
+            ↓
+Password guessing attempts
+            ↓
+Potential account compromise
+            ↓
+Unauthorised access to systems
+            ↓
+Potential data modification or exposure
+            ↓
+Business impact
+
+### Connecting Attacks with Defensive Controls
+
+| Attacker's Opportunity | Defender's Countermeasure |
+|---|---|
+| Short passwords | Longer, randomly generated passwords |
+| Common dictionary words | Randomly generated passphrases |
+| Predictable character substitutions | Genuine randomness |
+| Password reuse | Unique passwords and password managers |
+| Stolen credentials | Multi-factor authentication (MFA) |
+| Repeated login attempts | Rate limiting and authentication monitoring |
+| Compromised accounts | Least privilege and access controls |
+
+What I found interesting is that an attacker looks for shortcuts, while a defender tries to eliminate those shortcuts without making security unnecessarily difficult for users.
+
+### Connecting This to My SAP BW Experience
+
+My SAP BW experience also helped me relate to this scenario. If someone gained unauthorised access to an enterprise account, the damage would depend on the permissions assigned to that account. This could potentially lead to unauthorised access to reports, data modification, or disruption of business processes.
+
+Authentication protects the entry point, while authorisation determines what an authenticated user is permitted to do.
+
+This helped me understand why strong passwords, MFA, least privilege and continuous monitoring are complementary security controls rather than independent concepts.
+
+A strong password protects the entrance. Appropriate permissions limit the damage if that entrance is compromised.
+
 
 ## My Takeaway
 
