@@ -13,13 +13,7 @@
 | Security+ connections | Reconnaissance, social engineering, access control, information disclosure and risk mitigation |
 | Status | All three practical investigation questions answered correctly |
 
-## Why I started this journey
 
-After clearing CompTIA Security+, I wanted to move beyond theoretical understanding and actually experience how cybersecurity works in practice. As someone currently working in SAP BW production support, I am familiar with investigating failures, following evidence and connecting information from multiple systems. But cybersecurity is a different domain, and I wanted to build its fundamentals properly.
-
-I started Advent of Cyber to explore both attacker and defender perspectives. I am still discovering which cybersecurity specialization suits me best; I am not committing to red teaming just because I am learning how attackers think. My first challenge was the warm-up, and the earlier days introduced operating systems, password security, phishing and Linux reconnaissance. Day 5 brought those concepts together through OSINT.
-
-And honestly, what started as a simple newspaper website somehow became a lesson on IP addresses, Linux filenames, digital evidence, AI crawlers and why PDFs can be a little too talkative.
 
 ## 1. The challenge: what happened in Wareville?
 
@@ -392,25 +386,6 @@ This is encouraging because my existing experience is not wasted as I transition
 | `exiftool <file>` | Read metadata |
 | `exiftool -Author <file>` | Extract the Author field |
 
-### Interview questions I can now answer
-
-**Q: Is robots.txt a security control?**  
-No. It communicates crawling preferences. Actual protection requires access enforcement on the server.
-
-**Q: What is the difference between passive and active reconnaissance?**  
-Passive reconnaissance collects information without directly interacting with target systems. Active reconnaissance involves direct interaction. Requesting a page from a target website produces HTTP traffic and may be logged.
-
-**Q: How can metadata become a security risk?**  
-A publicly shared file may contain embedded information not intended for disclosure. Even non-secret fields can become valuable when combined with other clues.
-
-**Q: What can defenders do about document metadata exposure?**  
-Inspect files before publication, remove unnecessary metadata, verify the exported file, protect confidential resources, and train publishers on data handling.
-
-**Q: What is the difference between OSINT and social engineering?**  
-OSINT collects and analyzes publicly available information. Social engineering attempts to manipulate people. Information gained through OSINT can help an attacker personalize a social engineering attempt.
-
-**Q: How did I troubleshoot the timeout?**  
-I compared the browser's destination IP with the currently assigned target IP, identified the discrepancy and retried using the correct address.
 
 ## 11. Practical portfolio idea
 
